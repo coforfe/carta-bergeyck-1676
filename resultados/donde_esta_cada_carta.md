@@ -9,7 +9,7 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - **Tercera carta de Bergeyck en cifra, noviembre de 1676: ff. 258r-261r (imágenes 263-266).** Traducción de la época desde el f. 262r (imagen 267 derecha). Comprobado.
 - **Cuarta, firmada por Bergeyck: imágenes 268 derecha a 270 izquierda.** Los dos bloques en cifra están tachados y con su descifrado al margen. Comprobado.
 - **Conclusión: las cuatro cartas francesas en cifra de Bergeyck en este tomo ya se descifraron en su época y la copia se conserva.**
-- f. 3r-v (imágenes 6-7): cifra del Condestable (letras y números). Descifrado de la época en el f. 1r (imagen 2 derecha), mismo comienzo. Comprobado.
+- f. 3r-v (imágenes 6-7): cifra del Condestable (letras y números). Descifrado de la época en el f. 1r (imagen 4 derecha), mismo comienzo. Comprobado.
 - f. 252r-v (imágenes 257-258): Loeches, 18 de noviembre de 1676, firma «El Conde de Monterrey» (firma: inferido). Cifra corta. No se ha visto su descifrado.
 
 ## La «Representación», ff. 91r-96v (imágenes 94 derecha a 100 izquierda), toda en cifra
