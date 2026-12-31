@@ -1,6 +1,6 @@
 import sys,os
 raiz=sys.argv[1]; arch=sys.argv[2]
-ns={}; exec(open(os.path.join(raiz,'analisis/tabla_representacion.py')).read(),ns); T=ns['T']
+ns={}; exec(open(os.path.join(raiz,sys.argv[3] if len(sys.argv)>3 else 'analisis/tabla_representacion.py')).read(),ns); T=ns['T']
 import collections; falta=collections.Counter(); tot=0
 for l in open(os.path.join(raiz,arch)):
     l=l.rstrip('\n')

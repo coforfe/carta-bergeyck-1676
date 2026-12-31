@@ -1,7 +1,7 @@
 # Mss/2413, ff. 91r-93r (imagenes 94 derecha a 96 derecha). Copia v1, una lectura, solo mirando en el visor.
 # | = espacio ancho; ? = signo tapado por el margen interior
 @94R f91r
-180.a.96.ta.179.11
+180.a.96.to.179.11
 91.13.11.22.96.15.100|74.6|59.72.17|71.15.101
 2.17|da.93.15.41|de.11.20.19.6.24|xa|147
 53.de|11.75.43.11|41|178|119|22.10|100.43
