@@ -1,0 +1,42 @@
+{
+ "signos": 3543,
+ "tapados": 108,
+ "visibles": 3435,
+ "visibles_sin_valor": 1,
+ "palabras": 1155,
+ "enteras": 1026,
+ "parte": 0.8883,
+ "con_letras_suplidas": 103,
+ "con_descuido_corregido": 21,
+ "sin_leer_o_dudosas": [
+  "<Olanda?>",
+  "[?]",
+  "(y?)",
+  "[?]",
+  "[?]"
+ ],
+ "descuidos": [
+  "a{c}",
+  "necessidades{mecessidades}",
+  "hallan{halla}",
+  "reales{los}",
+  "alojamientos{alojamiento}",
+  "passaron{passaror}",
+  "christia{chmtia}nissimo",
+  "assi{si}",
+  "ciudad{cindad}",
+  "todo{do}",
+  "antes{ante}",
+  "suspiros{suspiris}",
+  "por{poer}",
+  "por{po}",
+  "alli{lli}",
+  "en{eo}",
+  "mismos{mismo}",
+  "fija{feja}",
+  "por{pou}",
+  "ducientos{duciento}",
+  "dichas{cha}"
+ ],
+ "renglones_que_no_coinciden": 0
+}

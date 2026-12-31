@@ -16,7 +16,7 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - Dorso, f. 96v: «Representación hecha a Su Mag.d por el Baron de Bergeyck sobre el estado y necesidad del pais baxo. Decifrado en H[…] a 16 de Julio 1676» (lugar: NO VERIFICADO). Luego se descifró entonces.
 - **¿Se conserva ese descifrado? No lo hemos encontrado** en el tomo entre las imágenes 40 y 150 (vistos los encabezados de todas). El resto del tomo y los demás tomos: NO VERIFICADO.
 - Leída entera con una tabla sacada solo de la cifra. Punto de entrada: el grupo repetido du.22.n.95.70.51.n.100.23 = «vu-e-s-sa ma-ge-s-ta-d» y las filas de cinco.
-- Prueba: la tabla v2 se cerró en el commit caa8f46 con los ff. 91r-93r; en los ff. 93v-95r, no copiados hasta entonces, da valor a todos los signos visibles menos uno («so» = xo, «exhortación») y se lee de corrido.
+- Prueba: la tabla v2 se cerró en el commit caa8f46 con los ff. 91r-93r; en los ff. 93v-95r, no copiados hasta entonces, da valor a 1.328 de los 1.331 signos visibles (los otros: «so» = xo, y dos ceros tachados, uno de los cuales es una letra tachada) y se lee de corrido. Corregido el 1-1-2027: antes decía «todos menos uno».
 - Faltan unos 100 finales de línea en los vueltos, dentro del pliegue de la encuadernación; ampliar no los recupera.
 - **Es la cifra de don Francisco de Borja.** Andrew Beling publicó el 7-12-2026 30 valores de ella, sacados de una carta de 1678 con descifrado de la época (Cyphersolver, research/borja_villahermosa_1673). Comparados después de cerrar la nuestra: 29 iguales y uno es la misma letra (y / i).
 
