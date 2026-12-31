@@ -6,6 +6,21 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - **f. 107r, Madrid, 1 de julio de 1676.** Es otra carta, en claro. En el margen amplía la clave, «avec permission de V.E.»: 269 y 270 don Fernando de Valenzuela; 271 y 272 don Francisco de Borja; 273 y 274 don Juan Henríquez; 275 conde de Medellín; 276 y 277 don Juan de Austria; 278 y 279 marqués de Mejorada; 280 y 281 duque de Osuna. (Comprobado, leído ampliado.) Inferido: la clave original acaba en el 268.
 - En esa misma carta Bergeyck dice que ni él ni su secretario ni el de Borja pudieron descifrar más de la mitad de una carta del duque del 10 de junio.
 - **Carta del 22 de octubre de 1676 (El Escorial): ff. 208r-212r en cifra (imágenes 213-217); traducción de la época en ff. 204r-207r (imágenes 209-212).** De esta pareja sale la clave (`analisis/tabla_bergeyck.py`).
-- **Tercera carta de Bergeyck en cifra: desde el f. 258r (imagen 263).** Por mirar si tiene traducción.
-- f. 3r-v (imágenes 6-7): otra carta en cifra, con otra tabla, de otro remitente. Por mirar.
-- f. 252r-v (imágenes 257-258): carta en castellano con cifra, noviembre de 1676. Por mirar.
+- **Tercera carta de Bergeyck en cifra, noviembre de 1676: ff. 258r-261r (imágenes 263-266).** Traducción de la época desde el f. 262r (imagen 267 derecha). Comprobado.
+- **Cuarta, firmada por Bergeyck: imágenes 268 derecha a 270 izquierda.** Los dos bloques en cifra están tachados y con su descifrado al margen. Comprobado.
+- **Conclusión: las cuatro cartas francesas en cifra de Bergeyck en este tomo ya se descifraron en su época y la copia se conserva.**
+- f. 3r-v (imágenes 6-7): cifra del Condestable (letras y números). Descifrado de la época en el f. 1r (imagen 2 derecha), mismo comienzo. Comprobado.
+- f. 252r-v (imágenes 257-258): Loeches, 18 de noviembre de 1676, firma «El Conde de Monterrey» (firma: inferido). Cifra corta. No se ha visto su descifrado.
+
+## La «Representación», ff. 91r-96v (imágenes 94 derecha a 100 izquierda), toda en cifra
+- Dorso, f. 96v: «Representación hecha a Su Mag.d por el Baron de Bergeyck sobre el estado y necesidad del pais baxo. Decifrado en H[…] a 16 de Julio 1676» (lugar: NO VERIFICADO). Luego se descifró entonces.
+- **¿Se conserva ese descifrado? No lo hemos encontrado** en el tomo entre las imágenes 40 y 150 (vistos los encabezados de todas). El resto del tomo y los demás tomos: NO VERIFICADO.
+- Leída entera con una tabla sacada solo de la cifra. Punto de entrada: el grupo repetido du.22.n.95.70.51.n.100.23 = «vu-e-s-sa ma-ge-s-ta-d» y las filas de cinco.
+- Prueba: la tabla v2 se cerró en el commit caa8f46 con los ff. 91r-93r; en los ff. 93v-95r, no copiados hasta entonces, da valor a todos los signos visibles menos uno («so» = xo, «exhortación») y se lee de corrido.
+- Faltan unos 100 finales de línea en los vueltos, dentro del pliegue de la encuadernación; ampliar no los recupera.
+- **Es la cifra de don Francisco de Borja.** Andrew Beling publicó el 7-12-2026 30 valores de ella, sacados de una carta de 1678 con descifrado de la época (Cyphersolver, research/borja_villahermosa_1673). Comparados después de cerrar la nuestra: 29 iguales y uno es la misma letra (y / i).
+
+## Más piezas en la misma cifra, sin leer
+- **Borja, ff. 118r-119 y 121r-122r (imágenes 124-128)**, Madrid, 16 de […] de 1676, con firma «Fran.co de Borja».
+- **Carta desde el f. 31r (imagen 44 derecha) hasta la imagen 47**, mismo saludo («Sobrino y S.r mio»); firma por mirar.
+- Condestable, ff. 139r-141r (imágenes 145-147): por mirar si está en `condestable1675`.
