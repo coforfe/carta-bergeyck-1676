@@ -116,6 +116,18 @@ That is why a paper of Bergeyck's is in Borja's cipher, and why its back says th
 
 Mss/2413 also has five letters of his in French with passages in another cipher (ff. 17r, 75r, 208r, 258r and images 268-270). All five have their decipherment of the time in the volume. The table taken from the letter of 22 October 1676 is in [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), and where each piece is, in [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
 
+**How that other cipher works.** It is of the same family as Borja's, but with other values and in French:
+
+| Signs | Stand for | Example |
+|:---|:---|:---|
+| 30 to 136, by fives | syllables in a, e, i, o, u | 35 to 39 = *la le li lo lu*; 130 to 134 = *ra re ri ro ru* |
+| Vowel and consonant | one letter, or *s* and a vowel | `of` = *r*, `uf` = *s*, `eb` = *se* |
+| Single letters and 18 to 25 | one letter | `a` = *o*, `e` = *s*, `18` = *a* |
+| 154 to 282 | words and names | 162 Flanders, 241 the King, 249 His Majesty |
+| 105, 107, 108 and those above 282 | nothing | filler, almost always between two phrases |
+
+**Checked in a letter that was not used to make the table.** The table comes from the letter of 22 October 1676 and was closed on 31 December 2026 (commit `aecd596`). The next day we applied it to two pieces of the letter of 1 July (ff. 75v-76r, 175 signs). Of the 244 letters it gives, 234 (95.9 %) are in the clear copy of the time, in the same order; the best of 1,000 shuffled tables reaches 47.8 %. The program is [`analisis/prueba_1jul1676.py`](analisis/prueba_1jul1676.py). The signs were copied after the clear copy had been seen.
+
 ## How it was done
 
 1. Copy of ff. 91r-93r and a table taken from the cipher alone: [`analisis/tabla_representacion.py`](analisis/tabla_representacion.py). Closed in commit `caa8f46`.

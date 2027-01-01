@@ -122,6 +122,18 @@ Por eso un papel de Bergeyck está en la cifra de Borja, y por eso el dorso dice
 
 El Mss/2413 tiene además cinco cartas suyas en francés con pasajes en otra cifra (ff. 17r, 75r, 208r, 258r e imágenes 268-270). Las cinco tienen su descifrado de la época en el tomo. La tabla sacada de la carta del 22 de octubre de 1676 está en [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), y dónde está cada pieza, en [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
 
+**Cómo funciona esa otra cifra.** Es de la misma familia que la de Borja, pero con otros valores y en francés:
+
+| Signos | Valen | Ejemplo |
+|:---|:---|:---|
+| 30 a 136, de cinco en cinco | sílabas en a, e, i, o, u | 35 a 39 = *la le li lo lu*; 130 a 134 = *ra re ri ro ru* |
+| Vocal y consonante | una letra, o *s* y vocal | `of` = *r*, `uf` = *s*, `eb` = *se* |
+| Letras sueltas y 18 a 25 | una letra | `a` = *o*, `e` = *s*, `18` = *a* |
+| 154 a 282 | palabras y nombres | 162 Flandes, 241 el Rey, 249 Su Majestad |
+| 105, 107, 108 y los mayores de 282 | nada | relleno, casi siempre entre dos frases |
+
+**Comprobado en una carta que no se usó para hacer la tabla.** La tabla sale de la carta del 22 de octubre de 1676 y se cerró el 31 de diciembre de 2026 (commit `aecd596`). Al día siguiente la aplicamos a dos trozos de la del 1 de julio (ff. 75v-76r, 175 signos). De las 244 letras que da, 234 (el 95,9 %) están, en el mismo orden, en la copia en claro de la época; la mejor de 1.000 tablas barajadas se queda en el 47,8 %. El programa es [`analisis/prueba_1jul1676.py`](analisis/prueba_1jul1676.py). Los signos se copiaron después de ver la copia en claro.
+
 ## Cómo se ha hecho
 
 1. Copia de los ff. 91r-93r y tabla sacada solo de la cifra: [`analisis/tabla_representacion.py`](analisis/tabla_representacion.py). Se cerró en el commit `caa8f46`.
