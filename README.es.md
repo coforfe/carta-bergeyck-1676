@@ -12,7 +12,7 @@ Biblioteca Nacional de España, **Mss/2413, ff. 91r-96v** ([visor, imágenes 94 
 - **Comprobado:** ninguna de 1.000 tablas con los mismos valores barajados se acerca a ese resultado. Esta medida se hizo después de leer el texto.
 - **Comprobado:** es la cifra de don Francisco de Borja. Andrew Beling [publicó 81 valores](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) el 7 de diciembre de 2026, casi todos sacados de cartas de 1678 y 1679 con descifrado de la época. No los usamos para leer este papel: nuestra tabla sale solo de la cifra. Comparados después, 79 son iguales, otro es la misma letra (6 = i, y) y el último (28 = V.E.) no sale aquí. **Así que buena parte de la clave ya estaba publicada:** los valores de Beling cubren el 85 % de los signos visibles de este papel. Cuenta en [`resultados/comparacion_beling.json`](resultados/comparacion_beling.json).
 - **Comprobado con un descifrado de la época:** el mismo tomo tiene una carta cifrada de Borja (Madrid, 16 de diciembre de 1676, ff. 118r-122r) y, metida dentro, una hoja de otra mano con su descifrado (f. 119r-v). Aplicamos nuestra tabla, sin cambiarla, a los 18 primeros renglones en cifra: 335 de las 345 letras que da son las de la hoja («es cierto que V.E. lo tiene representado todo…»). Quien copió esos renglones ya conocía la tabla y había visto la hoja. De ahí salen dos valores que aquí no aparecen: 28 = V.E. (ya dado por Beling) y 117 = porque. Cuenta en [`resultados/comparacion_borja.json`](resultados/comparacion_borja.json).
-- **Comprobado:** de las 1.155 palabras, 1.026 (el 88,8 %) se leen enteras tal como están escritas. En 103 falta alguna letra, tapada por la encuadernación. En 21 hay un descuido de quien cifró, que corregimos. Quedan cinco sin leer o dudosas.
+- **Comprobado:** de las 1.155 palabras, 1.026 (el 88,8 %) se leen enteras tal como están escritas. Cyphersolver, que no cuenta cuatro palabras en claro y separa tres que nosotros unimos, da 1.022 de 1.154 (88,6 %). En 103 falta alguna letra, tapada por la encuadernación. En 21 hay un descuido de quien cifró, que corregimos. Quedan cinco sin leer o dudosas.
 - **Comprobado:** una nota al dorso dice «Decifrado en […] a 16 de Julio 1676». **No hemos encontrado ese descifrado.** Hemos mirado los encabezados de las imágenes 40 a 150; el resto del tomo y los demás tomos, NO VERIFICADO.
 - **Inferido:** se escribió entre mediados de mayo y el 16 de julio de 1676. Las dos plazas de Henao serían Condé y Bouchain.
 - **Inferido:** 173 = «Olanda». Solo sale una vez.
@@ -109,9 +109,18 @@ En negrita, los valores que salen en esta pieza; en cursiva, los que se deducen 
 
 Jan Baptist van Brouchoven, barón de Bergeyck. Según la [Wikipedia en neerlandés](https://nl.wikipedia.org/wiki/Jan_Baptist_van_Brouchoven), el gobernador lo mandó a Madrid en enero de 1676 para explicar al rey el mal estado del ejército de Flandes, y en agosto lo nombraron enviado extraordinario en Londres. Encaja con este papel, que cita una petición anterior y propone insistir en Londres. Que sea la misma persona es **inferido**: el papel solo dice «varon de Verghic» y, al dorso, «Baron de Bergeyck».
 
+## Con qué carta se mandó
+
+**Comprobado: es el papel que Bergeyck mandó a Villahermosa con su carta del 1 de julio de 1676.** Lo preguntó Dan Bourdeau y lo dicen dos cartas del mismo tomo:
+
+- **Bergeyck**, Madrid, 1 de julio (en cifra, [f. 75r](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=78) y siguientes; en claro, [f. 107r](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=110) y siguientes): adjunta «coppie de l'es[crit] ou Memorial que j'ay presenté au Roy», y ha pedido a don Francisco de Borja «de le vouloir faire mettre en chiffre par son secretaire».
+- **Borja**, el mismo día ([f. 73r-v](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=76)): queda a su cargo «mandar cifrar el papel ynclusso», para aliviar al secretario del barón. En la posdata: «después de escrita esta ha embiado el varón por el papel cifrado con mi cifra […] y se le he embiado».
+
+Por eso un papel de Bergeyck está en la cifra de Borja, y por eso el dorso dice que se descifró el 16 de julio, quince días después.
+
 ## Sus cartas francesas del mismo tomo
 
-El Mss/2413 tiene además cuatro cartas suyas en francés con pasajes en otra cifra (ff. 17r, 208r, 258r e imágenes 268-270). Las cuatro tienen su descifrado de la época en el tomo. La tabla sacada de la carta del 22 de octubre de 1676 está en [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), y dónde está cada pieza, en [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
+El Mss/2413 tiene además cinco cartas suyas en francés con pasajes en otra cifra (ff. 17r, 75r, 208r, 258r e imágenes 268-270). Las cinco tienen su descifrado de la época en el tomo. La tabla sacada de la carta del 22 de octubre de 1676 está en [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), y dónde está cada pieza, en [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
 
 ## Cómo se ha hecho
 

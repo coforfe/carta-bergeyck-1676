@@ -24,3 +24,7 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - **Borja, ff. 118r-v y 121r-122r (imágenes 124-128)**, Madrid, 16 de diciembre de 1676, con firma «Fran.co de Borja». **Tiene descifrado de la época: f. 119r-v (imágenes 125 derecha y 126 izquierda)**, comprobado el 1-1-2027 (`comparacion_borja.json`). No daría los puntos de una lectura nueva.
 - **Carta desde el f. 31r (imagen 44 derecha) hasta la imagen 47**, mismo saludo («Sobrino y S.r mio»); firma por mirar.
 - Condestable, ff. 139r-141r (imágenes 145-147): por mirar si está en `condestable1675`.
+
+## Añadido el 1-1-2027: ff. 73 a 76 (imágenes 76 a 79)
+- **f. 73r-74r:** don Francisco de Borja a Villahermosa, Madrid, 1 de julio de 1676, casi toda en claro, con algunos renglones en cifra tachados y su descifrado encima. Habla del papel del barón «cifrado con mi cifra».
+- **ff. 75r en adelante:** carta de Bergeyck a Villahermosa, «Madrid 1.er de Juillet 1676», en francés y con mucho texto en su propia cifra. Es la quinta en esa cifra. En el margen del f. 75r, también en cifra, están las ampliaciones de la clave del 269 al 281. El f. 107r y siguientes son su copia en claro (comprobado: mismo comienzo, y «Mon.r D. fr.co de Borja» donde la cifra pone 256 73 ud 23 130 ul 52 e 53 71 33 of 106 135). En el f. 107v dice que adjunta copia del memorial presentado al Rey, y en el 108r, que pidió a Borja que se lo cifrase: es la «Representación» de los ff. 91r-96v.

@@ -12,7 +12,7 @@ Biblioteca Nacional de España, **Mss/2413, ff. 91r-96v** ([viewer, images 94 to
 - **Checked:** none of 1,000 tables with the same values shuffled comes near that result. This was measured after the text had been read.
 - **Checked:** it is the cipher of Don Francisco de Borja. Andrew Beling [published 81 values](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) on 7 December 2026, nearly all taken from letters of 1678 and 1679 with a decipherment of the time. We did not use them to read this paper: our table comes from the cipher alone. Compared afterwards, 79 are the same, another is the same letter (6 = i, y), and the last (28 = V.E.) does not occur here. **So a good part of the key was already published:** Beling's values cover 85 % of the visible signs of this paper. The count is in [`resultados/comparacion_beling.json`](resultados/comparacion_beling.json).
 - **Checked against a decipherment of the time:** the same volume has a letter in cipher by Borja (Madrid, 16 December 1676, ff. 118r-122r) and, tucked inside it, a sheet in another hand with its decipherment (f. 119r-v). We applied our table, unchanged, to the first 18 lines in cipher: 335 of the 345 letters it gives are those of the sheet («es cierto que V.E. lo tiene representado todo…»). Whoever copied those lines already knew the table and had seen the sheet. Two values that do not occur here come from it: 28 = V.E. (already given by Beling) and 117 = porque. The count is in [`resultados/comparacion_borja.json`](resultados/comparacion_borja.json).
-- **Checked:** of the 1,155 words, 1,026 (88.8 %) read whole exactly as written. In 103 some letters are hidden by the binding. In 21 there is a slip by the person who enciphered, which we correct. Five are unread or doubtful.
+- **Checked:** of the 1,155 words, 1,026 (88.8 %) read whole exactly as written. Cyphersolver, which does not count four words in clear and splits three that we join, gives 1,022 of 1,154 (88.6%). In 103 some letters are hidden by the binding. In 21 there is a slip by the person who enciphered, which we correct. Five are unread or doubtful.
 - **Checked:** a note on the back says «Decifrado en […] a 16 de Julio 1676» («Deciphered at […] on 16 July 1676»). **We have not found that decipherment.** We looked at the headings of images 40 to 150; the rest of the volume and the other volumes are NOT VERIFIED.
 - **Inferred:** it was written between mid-May and 16 July 1676. The two fortresses in Hainaut would be Condé and Bouchain.
 - **Inferred:** 173 = «Olanda» (Holland). It occurs only once.
@@ -103,9 +103,18 @@ Bold: values that occur in this paper. Italic: values implied by the order and n
 
 Jan Baptist van Brouchoven, baron of Bergeyck. According to the [Dutch Wikipedia](https://nl.wikipedia.org/wiki/Jan_Baptist_van_Brouchoven), the governor sent him to Madrid in January 1676 to explain to the king the sorry state of the army in Flanders, and in August he was named envoy extraordinary to London. That fits this paper, which mentions an earlier petition and proposes pressing the matter in London. That it is the same person is **inferred**: the paper only says «varon de Verghic» and, on the back, «Baron de Bergeyck».
 
+## With which letter it was sent
+
+**Checked: it is the paper Bergeyck sent to Villahermosa with his letter of 1 July 1676.** Dan Bourdeau asked, and two letters in the same volume say so:
+
+- **Bergeyck**, Madrid, 1 July (in cipher, [f. 75r](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=78) onwards; in clear, [f. 107r](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=110) onwards): he encloses "coppie de l'es[crit] ou Memorial que j'ay presenté au Roy" (a copy of the paper or Memorial that I presented to the King), and has asked don Francisco de Borja "de le vouloir faire mettre en chiffre par son secretaire" (to have his secretary put it in cipher).
+- **Borja**, the same day ([f. 73r-v](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=76)): he will see to "mandar cifrar el papel ynclusso" (having the enclosed paper put in cipher), to relieve the baron's secretary. In the postscript: "después de escrita esta ha embiado el varón por el papel cifrado con mi cifra […] y se le he embiado" (after this was written the baron sent for the paper in my cipher, and I have sent it to him).
+
+That is why a paper of Bergeyck's is in Borja's cipher, and why its back says that it was deciphered on 16 July, fifteen days later.
+
 ## His French letters in the same volume
 
-Mss/2413 also has four letters of his in French with passages in another cipher (ff. 17r, 208r, 258r and images 268-270). All four have their decipherment of the time in the volume. The table taken from the letter of 22 October 1676 is in [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), and where each piece is, in [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
+Mss/2413 also has five letters of his in French with passages in another cipher (ff. 17r, 75r, 208r, 258r and images 268-270). All five have their decipherment of the time in the volume. The table taken from the letter of 22 October 1676 is in [`analisis/tabla_bergeyck.py`](analisis/tabla_bergeyck.py), and where each piece is, in [`resultados/donde_esta_cada_carta.md`](resultados/donde_esta_cada_carta.md).
 
 ## How it was done
 
