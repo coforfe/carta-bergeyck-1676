@@ -10,7 +10,7 @@ Biblioteca Nacional de España, **Mss/2413, ff. 91r-96v** ([viewer, images 94 to
 
 - **Checked:** the table was built from ff. 91r-93r and closed in a commit (`caa8f46`). Folios 93v-95r were copied afterwards. Of their 1,331 visible signs, the table gave a value to 1,328, and the text reads on without a break. The other three are «so», which turned out to be «xo» (in «exortacion»), and two crossed zeros, one of which is in fact a crossed-out letter.
 - **Checked:** none of 1,000 tables with the same values shuffled comes near that result. This was measured after the text had been read.
-- **Checked:** it is the cipher of Don Francisco de Borja. Andrew Beling [published 30 values](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) on 7 December 2026, taken from a letter of 1678 with a decipherment of the time. We did not use them to read this paper. Compared afterwards, 29 are the same and the other is the same letter (6 = i, y).
+- **Checked:** it is the cipher of Don Francisco de Borja. Andrew Beling [published 81 values](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) on 7 December 2026, nearly all taken from letters of 1678 and 1679 with a decipherment of the time. We did not use them to read this paper: our table comes from the cipher alone. Compared afterwards, 79 are the same, another is the same letter (6 = i, y), and the last (28 = V.E.) does not occur here. **So a good part of the key was already published:** Beling's values cover 85 % of the visible signs of this paper. The count is in [`resultados/comparacion_beling.json`](resultados/comparacion_beling.json).
 - **Checked:** of the 1,155 words, 1,026 (88.8 %) read whole exactly as written. In 103 some letters are hidden by the binding. In 21 there is a slip by the person who enciphered, which we correct. Five are unread or doubtful.
 - **Checked:** a note on the back says «Decifrado en […] a 16 de Julio 1676» («Deciphered at […] on 16 July 1676»). **We have not found that decipherment.** We looked at the headings of images 40 to 150; the rest of the volume and the other volumes are NOT VERIFIED.
 - **Inferred:** it was written between mid-May and 16 July 1676. The two fortresses in Hainaut would be Condé and Bouchain.
@@ -110,7 +110,7 @@ Mss/2413 also has four letters of his in French with passages in another cipher 
 
 1. Copy of ff. 91r-93r and a table taken from the cipher alone: [`analisis/tabla_representacion.py`](analisis/tabla_representacion.py). Closed in commit `caa8f46`.
 2. Copy of ff. 93v-96v and reading with the closed table. The measure: `python3 -I analisis/prueba_apartado.py . quijote.txt`, result in [`resultados/prueba_apartado.json`](resultados/prueba_apartado.json).
-3. Comparison with Beling's values: `python3 -I analisis/comparar_beling.py . expanded_1678_key.tsv`.
+3. Comparison with Beling's values: `python3 -I analisis/comparar_beling.py . FOLDER`, with the `.tsv` files of his folder.
 4. Second look at the doubtful lines, and final table: [`analisis/tabla_final.py`](analisis/tabla_final.py).
 5. A program checks that every line of the reading says the same as the signs, and counts the words: `python3 -I analisis/comprobar_lectura.py .`
 
@@ -119,7 +119,7 @@ Mss/2413 also has four letters of his in French with passages in another cipher 
 ## Credits
 
 - Document: Biblioteca Nacional de España, Mss/2413, CC BY 4.0. The images were viewed in its viewer; none is reproduced here.
-- Thirty values of the same cipher: Andrew Beling, on [Cyphersolver](https://cyphersolver.com).
+- Eighty-one values of the same cipher, published earlier: Andrew Beling, on [Cyphersolver](https://cyphersolver.com).
 - Work by coforfe with the help of Claude (Anthropic).
 - Licence: code, MIT ([LICENSE](LICENSE)); texts, transcriptions and tables, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Other letters of the series: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).

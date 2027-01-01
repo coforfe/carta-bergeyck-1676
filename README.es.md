@@ -10,7 +10,7 @@ Biblioteca Nacional de España, **Mss/2413, ff. 91r-96v** ([visor, imágenes 94 
 
 - **Comprobado:** la tabla se sacó de los ff. 91r-93r y se cerró en un commit (`caa8f46`). Después se copiaron los ff. 93v-95r. De sus 1.331 signos visibles, la tabla dio valor a 1.328, y el texto se lee de corrido. Los otros tres son «so», que resultó ser «xo» (en «exortacion»), y dos ceros tachados; uno de ellos es en realidad una letra tachada.
 - **Comprobado:** ninguna de 1.000 tablas con los mismos valores barajados se acerca a ese resultado. Esta medida se hizo después de leer el texto.
-- **Comprobado:** es la cifra de don Francisco de Borja. Andrew Beling [publicó 30 valores](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) el 7 de diciembre de 2026, sacados de una carta de 1678 con descifrado de la época. No los usamos para leer este papel. Comparados después, 29 son iguales y el otro es la misma letra (6 = i, y).
+- **Comprobado:** es la cifra de don Francisco de Borja. Andrew Beling [publicó 81 valores](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673) el 7 de diciembre de 2026, casi todos sacados de cartas de 1678 y 1679 con descifrado de la época. No los usamos para leer este papel: nuestra tabla sale solo de la cifra. Comparados después, 79 son iguales, otro es la misma letra (6 = i, y) y el último (28 = V.E.) no sale aquí. **Así que buena parte de la clave ya estaba publicada:** los valores de Beling cubren el 85 % de los signos visibles de este papel. Cuenta en [`resultados/comparacion_beling.json`](resultados/comparacion_beling.json).
 - **Comprobado:** de las 1.155 palabras, 1.026 (el 88,8 %) se leen enteras tal como están escritas. En 103 falta alguna letra, tapada por la encuadernación. En 21 hay un descuido de quien cifró, que corregimos. Quedan cinco sin leer o dudosas.
 - **Comprobado:** una nota al dorso dice «Decifrado en […] a 16 de Julio 1676». **No hemos encontrado ese descifrado.** Hemos mirado los encabezados de las imágenes 40 a 150; el resto del tomo y los demás tomos, NO VERIFICADO.
 - **Inferido:** se escribió entre mediados de mayo y el 16 de julio de 1676. Las dos plazas de Henao serían Condé y Bouchain.
@@ -116,7 +116,7 @@ El Mss/2413 tiene además cuatro cartas suyas en francés con pasajes en otra ci
 
 1. Copia de los ff. 91r-93r y tabla sacada solo de la cifra: [`analisis/tabla_representacion.py`](analisis/tabla_representacion.py). Se cerró en el commit `caa8f46`.
 2. Copia de los ff. 93v-96v y lectura con la tabla cerrada. La medida: `python3 -I analisis/prueba_apartado.py . quijote.txt`, con resultado en [`resultados/prueba_apartado.json`](resultados/prueba_apartado.json).
-3. Comparación con los valores de Beling: `python3 -I analisis/comparar_beling.py . expanded_1678_key.tsv`.
+3. Comparación con los valores de Beling: `python3 -I analisis/comparar_beling.py . CARPETA`, con los `.tsv` de la suya.
 4. Segunda mirada a los renglones dudosos y tabla final: [`analisis/tabla_final.py`](analisis/tabla_final.py).
 5. Un programa comprueba que cada renglón de la lectura dice lo mismo que los signos, y cuenta las palabras: `python3 -I analisis/comprobar_lectura.py .`
 
@@ -125,7 +125,7 @@ El Mss/2413 tiene además cuatro cartas suyas en francés con pasajes en otra ci
 ## Créditos
 
 - Documento: Biblioteca Nacional de España, Mss/2413, CC BY 4.0. Las imágenes se han mirado en su visor; no se reproducen aquí.
-- Treinta valores de la misma cifra: Andrew Beling, en [Cyphersolver](https://cyphersolver.com).
+- Ochenta y un valores de la misma cifra, publicados antes: Andrew Beling, en [Cyphersolver](https://cyphersolver.com).
 - Trabajo de coforfe con ayuda de Claude (Anthropic).
 - Licencia: código, MIT ([LICENSE](LICENSE)); textos, transcripciones y tablas, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Otras cartas de la serie: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).

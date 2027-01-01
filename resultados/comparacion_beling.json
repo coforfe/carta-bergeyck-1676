@@ -1,0 +1,23 @@
+{
+ "valores_beling": 81,
+ "con_descifrado_de_epoca": 79,
+ "solo_contexto": [
+  "74",
+  "82"
+ ],
+ "iguales": 79,
+ "distintos_beling_aqui": {
+  "28": [
+   "VE",
+   null
+  ],
+  "6": [
+   "y",
+   "i"
+  ]
+ },
+ "signos_distintos_en_la_pieza": 136,
+ "de_ellos_en_beling": 80,
+ "signos_visibles": 3435,
+ "de_ellos_con_valor_en_beling": 2905
+}

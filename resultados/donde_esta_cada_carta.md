@@ -18,7 +18,7 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - Leída entera con una tabla sacada solo de la cifra. Punto de entrada: el grupo repetido du.22.n.95.70.51.n.100.23 = «vu-e-s-sa ma-ge-s-ta-d» y las filas de cinco.
 - Prueba: la tabla v2 se cerró en el commit caa8f46 con los ff. 91r-93r; en los ff. 93v-95r, no copiados hasta entonces, da valor a 1.328 de los 1.331 signos visibles (los otros: «so» = xo, y dos ceros tachados, uno de los cuales es una letra tachada) y se lee de corrido. Corregido el 1-1-2027: antes decía «todos menos uno».
 - Faltan unos 100 finales de línea en los vueltos, dentro del pliegue de la encuadernación; ampliar no los recupera.
-- **Es la cifra de don Francisco de Borja.** Andrew Beling publicó el 7-12-2026 30 valores de ella, sacados de una carta de 1678 con descifrado de la época (Cyphersolver, research/borja_villahermosa_1673). Comparados después de cerrar la nuestra: 29 iguales y uno es la misma letra (y / i).
+- **Es la cifra de don Francisco de Borja.** Andrew Beling publicó el 7-12-2026 81 valores de ella, casi todos de cartas de 1678 y 1679 con descifrado de la época (Cyphersolver, research/borja_villahermosa_1673). Comparados después de cerrar la nuestra: 79 iguales, uno es la misma letra (y / i) y 28 = V.E. no sale aquí. Corregido el 1-1-2027: antes decía 30 valores, porque solo habíamos mirado uno de sus archivos.
 
 ## Más piezas en la misma cifra, sin leer
 - **Borja, ff. 118r-119 y 121r-122r (imágenes 124-128)**, Madrid, 16 de […] de 1676, con firma «Fran.co de Borja».
