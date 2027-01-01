@@ -96,7 +96,7 @@ Bold: values that occur in this paper. Italic: values implied by the order and n
 
 **How it was opened.** A long group kept coming back: *du 22 n 95 · 70 51 n 100 23*. With rows of five it fits «vu-e-s-sa ma-ge-s-ta-d» («Your Majesty»), and that gives the rows of g, m, s and t. The rest came from the context of the first three folios.
 
-**Slips by the person who enciphered.** They wrote «mecessidades», «passaror», «suspiris», and «samrados» for «desamparados». They also mixed up similar signs: a 1 for an 11, a 24 for a 26. All are listed in [`resultados/recuento_palabras.json`](resultados/recuento_palabras.json).
+**Slips by the person who enciphered.** The text has «mecessidades», «passaror», «suspiris», and «samrados» for «desamparados». Similar signs were also mixed up: a 1 for an 11, a 24 for a 26. All are listed in [`resultados/recuento_palabras.json`](resultados/recuento_palabras.json).
 
 ## Who Bergeyck was
 
@@ -110,7 +110,7 @@ Mss/2413 also has four letters of his in French with passages in another cipher 
 
 1. Copy of ff. 91r-93r and a table taken from the cipher alone: [`analisis/tabla_representacion.py`](analisis/tabla_representacion.py). Closed in commit `caa8f46`.
 2. Copy of ff. 93v-96v and reading with the closed table. The measure: `python3 -I analisis/prueba_apartado.py . quijote.txt`, result in [`resultados/prueba_apartado.json`](resultados/prueba_apartado.json).
-3. Comparison with Beling's values: `python3 -I analisis/comparar_beling.py . FOLDER`, with the `.tsv` files of his folder.
+3. Comparison with Beling's values: `python3 -I analisis/comparar_beling.py . FOLDER`, with the `.tsv` files of that folder.
 4. Second look at the doubtful lines, and final table: [`analisis/tabla_final.py`](analisis/tabla_final.py).
 5. A program checks that every line of the reading says the same as the signs, and counts the words: `python3 -I analisis/comprobar_lectura.py .`
 
