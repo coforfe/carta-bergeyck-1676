@@ -21,6 +21,6 @@ Tomo 6 = Mss/2413. Imagen N, mitad derecha = f. (N-3) recto; mitad izquierda = f
 - **Es la cifra de don Francisco de Borja.** Andrew Beling publicó el 7-12-2026 81 valores de ella, casi todos de cartas de 1678 y 1679 con descifrado de la época (Cyphersolver, research/borja_villahermosa_1673). Comparados después de cerrar la nuestra: 79 iguales, uno es la misma letra (y / i) y 28 = V.E. no sale aquí. Corregido el 1-1-2027: antes decía 30 valores, porque solo habíamos mirado uno de sus archivos.
 
 ## Más piezas en la misma cifra, sin leer
-- **Borja, ff. 118r-119 y 121r-122r (imágenes 124-128)**, Madrid, 16 de […] de 1676, con firma «Fran.co de Borja».
+- **Borja, ff. 118r-v y 121r-122r (imágenes 124-128)**, Madrid, 16 de diciembre de 1676, con firma «Fran.co de Borja». **Tiene descifrado de la época: f. 119r-v (imágenes 125 derecha y 126 izquierda)**, comprobado el 1-1-2027 (`comparacion_borja.json`). No daría los puntos de una lectura nueva.
 - **Carta desde el f. 31r (imagen 44 derecha) hasta la imagen 47**, mismo saludo («Sobrino y S.r mio»); firma por mirar.
 - Condestable, ff. 139r-141r (imágenes 145-147): por mirar si está en `condestable1675`.
